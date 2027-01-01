@@ -121,6 +121,12 @@ subagent type) and a length bucket. Nothing else from your prompts is stored.
 python3 test_eta.py
 ```
 
+## Related
+
+[Batti](https://github.com/harshece16/claude-batti) tints the terminal window of a Claude Code
+session that waits on you (a permission prompt, an error, a finished turn), and `batti segment`
+puts the count of waiting sessions in the status line next to the ETA.
+
 ## License
 
 MIT
